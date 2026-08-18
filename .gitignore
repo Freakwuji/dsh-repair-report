@@ -1,0 +1,9 @@
+# DSH 维修报告仓库 - 只跟踪报告文件
+
+/*
+!/.gitignore
+!/README.md
+!/DSH_环境深度自检报告_2026-08-18.md
+!/DSH_维修故障社区汇报稿_2026-08-18.md
+!/DSH会话日志_检查已安装插件列表.md
+!/DeepSeek_Harness故障分析报告.md
